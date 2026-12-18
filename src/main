@@ -1,0 +1,5 @@
+int main() {
+    // This is a placeholder for the main function
+    // In a real application, this would be where the program starts
+    return 0;
+}

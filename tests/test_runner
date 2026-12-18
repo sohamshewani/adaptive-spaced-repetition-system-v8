@@ -1,0 +1,8 @@
+#!/bin/sh
+
+# Assuming C++17 is the standard
+# This is a simple shell script to run all test cases
+# For actual implementation, a more complex script or a CMake target would be needed
+
+cmake --build . --config Release
+./bin/core_test
